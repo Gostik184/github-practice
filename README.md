@@ -1,2 +1,1 @@
-﻿# GitHub Practice Project
-Repository for testing git remote, git push and git clone.
+﻿# GitHub Practice Project (Main Branch)
